@@ -6,7 +6,6 @@
   <a href="https://github.com/Relyoo">
     <img src="https://img.shields.io/badge/Cyber_Security-Cyber%20Side-red?style=flat-square&logo=target" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Game_Development-blue?style=flat-square&logo=unity" />
 </p>
 
 ---
